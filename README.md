@@ -8,7 +8,7 @@ Use JDK 17 e SDK Android 35. Execute `./gradlew test ktlintCheck detekt lintDebu
 
 Para distribuir, configure o ambiente `release` nas configurações do repositório com os segredos `APK_KEYSTORE_BASE64`, `APK_STORE_PASSWORD`, `APK_KEY_ALIAS` e `APK_KEY_PASSWORD`. O segredo `APK_KEYSTORE_BASE64` recebe o conteúdo do arquivo de chave em Base64. Use a mesma chave de distribuição nas releases futuras para permitir a atualização sobre a instalação anterior. A cada versão, incremente `versionCode` e atualize `versionName` em `app/build.gradle.kts`. Uma tag estável correspondente, como `v1.0.0`, inicia o workflow que verifica a assinatura, disponibiliza o APK de distribuição como artefato e o anexa à release.
 
-Depois que a CI passar em `main` e os segredos estiverem configurados, publique a primeira tag.
+Depois que a CI passar em `main` e os segredos estiverem configurados, envie a primeira tag. Se houver um rascunho no GitHub, o workflow o publica depois de anexar o APK com assinatura verificada.
 
 ```sh
 git tag v1.0.0
