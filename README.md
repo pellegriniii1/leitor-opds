@@ -19,9 +19,9 @@ git push origin v1.0.0
 
 Exporte a planilha em CSV UTF-8 com as colunas de `catalog/obras.csv`. Use datas AAAA-MM-DD. Registre somente obras e capas com autorização para a distribuição pretendida e guarde a comprovação em acesso restrito. Informe o perfil público do autor, a licença e seu link, a data da autorização, a URL HTTPS do arquivo EPUB ou PDF e a capa local em `catalog/covers/`.
 
-Execute `python3 scripts/catalog.py` para atualizar `catalog/index.xml`. No GitHub, selecione **Settings → Pages → Source → GitHub Actions**. A implantação publica `/catalog/index.xml` e as capas das entradas ativas. O endereço previsto é `https://ksocontato-tech.github.io/leitor-opds/catalog/index.xml`.
+Execute `python3 scripts/catalog.py` para atualizar `catalog/index.xml`. No GitHub, selecione **Settings → Pages → Source → GitHub Actions**. A implantação publica `/catalog/index.xml` e as capas das entradas ativas. O endereço previsto é `https://pellegriniii1.github.io/leitor-opds/catalog/index.xml`.
 
-Para solicitar retirada, consulte [TAKEDOWN.md](TAKEDOWN.md). Os plugins são mantidos no repositório separado `ksocontato-tech/leitor-opds-fontes`.
+Para solicitar retirada, consulte [TAKEDOWN.md](TAKEDOWN.md). Os plugins são mantidos no repositório separado `pellegriniii1/leitor-opds-fontes`.
 
 ## Licença
 

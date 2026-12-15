@@ -16,7 +16,7 @@ android {
         versionName = "1.0.0"
         val repository =
             providers.environmentVariable("GITHUB_REPOSITORY")
-                .orElse("ksocontato-tech/leitor-opds").get()
+                .orElse("pellegriniii1/leitor-opds").get()
         require(repository.matches(Regex("[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")))
         buildConfigField("String", "REPOSITORY", "\"$repository\"")
     }

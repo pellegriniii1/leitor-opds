@@ -3,7 +3,7 @@ name: Solicitar remoção de obra
 about: Peça a retirada imediata de uma obra do catálogo
 ---
 
-@ksocontato-tech
+@pellegriniii1
 
 ## Título ou ID e link da obra
 

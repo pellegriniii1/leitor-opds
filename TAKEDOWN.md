@@ -1,6 +1,6 @@
 # Solicitação de remoção
 
-Abra uma [solicitação de remoção no GitHub](https://github.com/ksocontato-tech/leitor-opds/issues/new?template=remocao.md) e mencione @ksocontato-tech. Informe o título ou ID da obra, o link da entrada e seu vínculo com ela. Compartilhe no chamado apenas informações públicas.
+Abra uma [solicitação de remoção no GitHub](https://github.com/pellegriniii1/leitor-opds/issues/new?template=remocao.md) e mencione @pellegriniii1. Informe o título ou ID da obra, o link da entrada e seu vínculo com ela. Compartilhe no chamado apenas informações públicas.
 
 A equipe retira a obra assim que tomar conhecimento do pedido do autor ou representante. O prazo para confirmar o atendimento é de até 2 dias úteis.
 
