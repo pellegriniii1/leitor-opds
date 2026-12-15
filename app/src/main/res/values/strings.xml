@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Leitor OPDS</string>
+    <string name="installed_version">Leitor OPDS · %1$s</string>
+    <string name="update_title">Atualização disponível</string>
+    <string name="update_message">A versão %1$s já está no GitHub.</string>
+    <string name="update_dismiss">Agora não</string>
+    <string name="update_open">Ver release</string>
+</resources>
